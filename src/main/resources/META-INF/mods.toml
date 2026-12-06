@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="tenblockloot"
+version="1.0.0"
+displayName="Ten Block Loot Chest"
+description="Spawns tiered Jujutsu Craft & CT Orb loot chests every 10 blocks broken."
+
+[[dependencies.tenblockloot]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tenblockloot]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
